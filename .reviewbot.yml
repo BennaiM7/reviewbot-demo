@@ -1,1 +1,1 @@
-analyses: [junit, checkstyle, pmd, spotbugs, javadoc, prone, jacoco]
+analyses: [junit, checkstyle, pmd, spotbugs, error_prone, javadoc, jacoco]
