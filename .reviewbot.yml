@@ -1,2 +1,1 @@
-analyses:
-  - junit
+analyses: [junit, checkstyle, pmd, spotbugs, error_prone, javadoc, jacoco]
